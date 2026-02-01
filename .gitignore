@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Local data / caches
+audio_cache/
+booth_data.db
+booth_known_faces.json
+known_faces/
+
+# Large models / archives
+models/vosk-model-ar/
+vosk-model-ar-0.22-linto-1.1.0.zip
+
+# Media / test artifacts
+test_audio.mp3
+
+# OS / editor
+.DS_Store
+Thumbs.db
